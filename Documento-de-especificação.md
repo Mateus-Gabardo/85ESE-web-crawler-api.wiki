@@ -36,3 +36,7 @@ O projeto tem como objetivo criar um sistema de microserviços para extrair info
 2. O Crawler extrai informações de músicas do site cifrasclub.com e retorna as informações úteis já formatadas.
 3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados, bem como chamar o crawler de música para realizar a extração dos dados. Será ele o responsável por salvar os dados.
 
+## Requisitos funcionais
+|**Id**| **Descrição** | **Versão** | **data** | **Status** |
+|--------|---------------|------------|----------|------------|
+| RF01 | O sistema deve ser capaz de extrair as letras de música disponíveis na internet | V01 | 18-10-23 | Homologado |
