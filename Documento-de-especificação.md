@@ -1,0 +1,38 @@
+# Documento de especificações do projeto de Microserviços para Extração de Letras de Músicas
+
+## Visão Geral
+O projeto tem como objetivo criar um sistema de microserviços para extrair informações de músicas do site cifraclub.com.br, organizar as informações relevantes e armazená-las em um banco de dados PostgreSQL. O sistema será composto por três microserviços interconectados via arquitetura REST que desempenham funções específicas, incluindo especificamente um crawler para extrair letras de músicas, um agendador para chamar o crawler em intervalos regulares e uma API backend para interagir com os dados coletados bem como realizar a comunicação entre eles.
+
+## Microserviços
+
+### 1. Crawler de Letras de Músicas
+   - **Objetivo**: Extrair informações de músicas do site cifrasclub.com, incluindo letras, letras e acordes título e compositor.
+   - **Tecnologia**: Utilizar o framework Scrapy para a extração de dados.
+   - **Funcionalidades**:
+     - Deverá ser capaz de entrar navegar dentro site, na listagem específica e extrair todas as informações relevantes.
+     - Deve ser capaz de coletar o título, compositor, somente a letra e letra e acordes.
+     - Deve retornar os dados em um formato estruturado em JSON.
+
+### 2. Agendador
+   - **Objetivo**: Chamar o crawler de letras de músicas em intervalos regulares para identificar novas músicas que foram adicionadas ao site cifrasclub.com.
+   - **Tecnologia**: Microserviço desenvolvido de Spring-Boot (Java);
+   - **Funcionalidades**:
+     - Configurar e gerenciar o agendamento das tarefas do crawler.
+     - Executar o crawler em intervalos predefinidos.
+
+### 3. API Backend
+   - **Objetivo**: Fornecer uma interface para interagir com o microserviço de crawler dados coletados pelo crawler e agendador.
+   - **Tecnologia**: Desenvolver uma API RESTful usando um framework adequado (por exemplo, Flask ou Django).
+   - **Funcionalidades**:
+     - Disponibilizar endpoints para acessar informações sobre músicas.
+     - Permitir consultas por título, artista, acordes, etc.
+     - Suportar operações CRUD (Create, Read, Update, Delete) para gerenciar os dados no banco de dados.
+
+## Banco de Dados
+- Utilizar PostgreSQL como o sistema de gerenciamento de banco de dados para armazenar as informações das músicas coletadas.
+
+## Fluxo de Trabalho
+1. O Agendador chama periodicamente o Crawler de Letras de Músicas.
+2. O Crawler extrai informações de músicas do site cifrasclub.com e as armazena no Banco de Dados PostgreSQL.
+3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados.
+
