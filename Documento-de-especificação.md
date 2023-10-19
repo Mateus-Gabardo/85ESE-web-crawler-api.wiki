@@ -33,6 +33,6 @@ O projeto tem como objetivo criar um sistema de microserviços para extrair info
 
 ## Fluxo de Trabalho
 1. O Agendador chama periodicamente o Crawler de Letras de Músicas.
-2. O Crawler extrai informações de músicas do site cifrasclub.com e as armazena no Banco de Dados PostgreSQL.
-3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados.
+2. O Crawler extrai informações de músicas do site cifrasclub.com e retorna as informações úteis já formatadas.
+3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados, bem como chamar o crawler de música para realizar a extração dos dados. Será ele o responsável por salvar os dados.
 
