@@ -36,7 +36,25 @@ O projeto tem como objetivo criar um sistema de microserviços para extrair info
 2. O Crawler extrai informações de músicas do site cifrasclub.com e retorna as informações úteis já formatadas.
 3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados, bem como chamar o crawler de música para realizar a extração dos dados. Será ele o responsável por salvar os dados.
 
+Claro, vou iniciar a lista de requisitos funcionais a partir do RF01:
+
 ## Requisitos funcionais
-|**Id**| **Descrição** | **Versão** | **data** | **Status** |
+
+| **Id** | **Descrição** | **Versão** | **Data**       | **Status** |
+|--------|---------------|------------|----------------|------------|
+| RF01   | O sistema deve ser capaz de extrair as letras de músicas do site cifraclub.com.br | V01 | 23-10-23 | Em desenvolvimento |
+| RF02   | O sistema deve ser capaz de organizar as informações relevantes extraídas das músicas | V01 | 23-10-23 | Em desenvolvimento |
+| RF03   | O sistema deve ser capaz de armazenar as informações das músicas em um banco de dados PostgreSQL | V01 | 23-10-23 | Em desenvolvimento |
+| RF04   | O sistema deve ser capaz de validar e limpar os dados extraídos das músicas para eliminar informações indesejadas | V01 | 23-10-23 | Em desenvolvimento |
+| RF05   | O sistema deve ser capaz de agendar a extração das letras de músicas em intervalos regulares | V01 | 23-10-23 | Em desenvolvimento |
+| RF06   | O sistema deve fornecer uma API backend para interagir com os dados coletados e permitir a comunicação entre os componentes | V01 | 23-10-23 | Em desenvolvimento |
+| RF07   | O sistema deve permitir aos usuários visualizar as letras de músicas de forma legível e amigável | V01 | 23-10-23 | Em desenvolvimento |
+| RF08   | O sistema deve ser capaz de atualizar periodicamente as letras de músicas para refletir as alterações no site cifraclub.com.br | V01 | 23-10-23 | Em desenvolvimento |
+
+Claro, aqui está o requisito não funcional no padrão especificado:
+
+## Requisitos não funcionais
+
+| **Id** | **Descrição** | **Versão** | **Data** | **Status** |
 |--------|---------------|------------|----------|------------|
-| RF01 | O sistema deve ser capaz de extrair as letras de música disponíveis na internet | V01 | 18-10-23 | Homologado |
+| RNF01  | O sistema deve ser disponibilizado como uma API (Application Programming Interface) para permitir a interação e integração com outros sistemas e aplicativos de forma eficiente e padronizada. | V01 | 23-10-23 | Em desenvolvimento |
