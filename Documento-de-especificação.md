@@ -116,11 +116,10 @@ A arquitetura em camadas tem algumas relações com os princípios do SOLID, que
 * [ADR web‐crawler-scheduler](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-records-for-web%E2%80%90crawler%E2%80%90scheduler)
 
 ## Padrões de projeto
-A o uso de padrões de projeto é fundamental na engenharia de software e no desenvolvimento de sistemas complexos. Esses padrões são soluções comprovadas para problemas recorrentes de design e arquitetura de software. Eles oferecem uma base sólida para a criação de sistemas que atendam às necessidades dos usuários, sejam facilmente mantidos e evoluam conforme as mudanças ocorrem.
+O uso de padrões de projeto é fundamental na engenharia de software e no desenvolvimento de sistemas complexos. Esses padrões são soluções comprovadas para problemas recorrentes de design e arquitetura de software, eles oferecem uma base sólida para a criação de sistemas que atendam às necessidades dos usuários, sejam facilmente mantidos e evoluam conforme as mudanças ocorrem.
 
-
-
-
+### **Web-crawler-scheduler**
+O serviço utiliza um padrão de projeto chamado _scheduler pattern_, que é responsável por controlar a execução threads de acordo com uma determinada politica de agendamento. Assim, o código só sera executado quando a condição pré estabelecida for cumprida, o que possibilita a execução recorrente de maneira automatizada.
 
 ## Pipeline
 ### Versionamento
