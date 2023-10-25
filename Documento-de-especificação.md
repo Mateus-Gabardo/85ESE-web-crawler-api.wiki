@@ -116,6 +116,11 @@ A arquitetura em camadas tem algumas relações com os princípios do SOLID, que
 
 ## Padrões de projeto
 
+## Pipeline
+### Versionamento
+- **GitHub**
+Plataforma de hospedagem de código-fonte que oferece controle de versão e colaboração para desenvolvedores. Ele é amplamente utilizado para armazenar e gerenciar o código-fonte de projetos de software.
+
 ### Ambientes
 Foram definidos três ambientes conforme o padrão atual do mercado de desenvolvimento de software, são eles:
 
@@ -127,11 +132,6 @@ Foram definidos três ambientes conforme o padrão atual do mercado de desenvolv
 
 Cada um dos ambientes possui caracteristicas e usos distintos, mas somente se utilizados de maneira conjunta e em sequência poderam garantir que o software seja desenvolvido de maneira profissional, e o processo de desenvolvimento cause o mínimo impacto possível aos usuários do sistema.
 
-## Pipeline
-### Versionamento
-- **GitHub**
-Plataforma de hospedagem de código-fonte que oferece controle de versão e colaboração para desenvolvedores. Ele é amplamente utilizado para armazenar e gerenciar o código-fonte de projetos de software.
-
 ### Servidor CI/CD
 - **Jenkins**
 Ferramenta de automação de código aberto que permite criar pipelines de entrega contínua e integração contínua. Ele é altamente configurável e suporta uma ampla variedade de plugins que facilitam a automação de tarefas, como compilação, teste e implantação.
@@ -142,7 +142,6 @@ O Maven é uma ferramenta de automação de compilação amplamente utilizada na
 Já o Docker é uma plataforma de contêiner que permite empacotar aplicativos e suas dependências em contêineres isolados. Ele simplifica o processo de implantação, garantindo que os aplicativos sejam executados consistentemente em diferentes ambientes, desde o desenvolvimento até a produção.
 
 ### Deploy
-
 
 ### Execução
 - **Docker e Kubernetes**
