@@ -146,3 +146,7 @@ Já o Docker é uma plataforma de contêiner que permite empacotar aplicativos e
 ### Execução
 - **Docker e Kubernetes**
 O Kubernetes é um orquestrador automatizado de containers, nele é possível automatizar a implantação, escalonamento e o gerenciamento dos aplicativos. O Docker e o Kubernetes funcionam de maneira extremamente eficiêntes quando utilizados em conjunto, ficando em responsabilidade do Docker a criação do container, e do Kubernetes o gerenciamento deles em cluster. Sendo assim, é possível controlar diversos aspectos, como o número máximo de réplicas, a quantidade de memória e processamento utilizado. O que trás diversos aspectos positivos, como a escalabidade, a auto recuperação, a reversão em caso de falha e a implementação contínua.
+
+### Documentação
+- **Swagger**
+O Swagger é um conjunto de ferramentas amplamente utilizado no mercado para a documentação de APIs, ele oferece um conjunto de funcionalidades que permite que a documentação seja construida de maneira automática com base no código que foi desenvolvido. Isso possibilita que a documentação esteja sempre atualizada e disponível para consulta quando necessario. Essas caracteristicas fazem com o que o Swagger seja fundamental em sistemas com amplas arquiteturas ou com uma grande complexidade na comunicação, já que faz com que não seja necessário o acionamento do time responsável para a integração da API com outros sistemas.
