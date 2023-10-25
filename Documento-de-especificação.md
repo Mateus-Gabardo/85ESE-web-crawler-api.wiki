@@ -1,6 +1,7 @@
 # Documento de especificações do projeto de Microserviços para Extração de Letras de Músicas
 
-<img src="https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/92892326/c00c10e3-7114-4ad8-8767-0382848552e7" width="800">
+![](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/46227839/be958134-8f81-4c53-bb71-54a8c5851b7d)
+
 
 ## Visão Geral
 O projeto tem como objetivo criar um sistema de microserviços para extrair informações de músicas do site cifraclub.com.br, organizar as informações 
