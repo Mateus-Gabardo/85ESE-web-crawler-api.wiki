@@ -86,11 +86,11 @@ Payload
 Response
 ```json
 {
-"title" = "Titulo da musica"
-"lyric" = "Letra"
-"author" = "Nome do autor"
-"cifra" = "XML da cifra"
-"link_ref" = "endereço da url"
+"title":"Titulo da musica",
+"lyric": "Letra",
+"author": "Nome do autor",
+"cifra" : "XML da cifra",
+"link_ref" : "endereço da url"
 }
 ```
 ### UC02 - Agendar Extração de Letras de Músicas
