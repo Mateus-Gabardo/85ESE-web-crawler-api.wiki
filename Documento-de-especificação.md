@@ -108,6 +108,7 @@ A arquitetura em camadas tem algumas relações com os princípios do SOLID, que
 4. **Princípio da Substituição de Liskov (LSP - Liskov Substitution Principle):** Embora o LSP seja mais aplicável a relacionamentos de herança, ele enfatiza que os objetos derivados devem ser substituíveis por objetos de suas classes base. Na arquitetura em camadas, a consistência nas interfaces entre camadas garante que diferentes implementações possam ser usadas de maneira intercambiável nas camadas, desde que cumpram as interfaces definidas.
 
 ### ADRs
+* [ADR web‐crawler‐cifras](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-records-for-web%E2%80%90crawler%E2%80%90cifras)
 
 ## Padrões de projeto
 
