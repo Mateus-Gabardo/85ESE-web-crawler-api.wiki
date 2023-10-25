@@ -6,6 +6,8 @@
 O projeto tem como objetivo criar um sistema de microserviços para extrair informações de músicas do site cifraclub.com.br, organizar as informações 
 relevantes e armazená-las em um banco de dados PostgreSQL. O sistema será composto por três microserviços interconectados via arquitetura REST que desempenham funções específicas, incluindo especificamente um crawler para extrair letras de músicas, um agendador para chamar o crawler em intervalos regulares e uma API backend para interagir com os dados coletados bem como realizar a comunicação entre eles.
 
+![](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/46227839/933380bd-ac8a-45e3-8c5b-47d830eea931)
+
 ## Microserviços
 
 ### 1. Crawler de Letras de Músicas
