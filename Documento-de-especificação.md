@@ -63,8 +63,24 @@ A comunicação entre esses microserviços é realizada seguindo o padrão REST 
 O REST é baseado em princípios simples, incluindo a utilização de URIs (Uniform Resource Identifiers) para identificar recursos, o uso de métodos HTTP para definir ações a serem executadas nos recursos (por exemplo, GET para recuperar, POST para criar), e a transferência de representações de recursos (normalmente em formato JSON ou XML) entre o cliente e o servidor. Isso torna a comunicação eficiente e altamente flexível.
 
 ### Estilo arquitetural
-* Crawler de música
-* API de gerenciamento.
+#### **Web-crawler-cifras**
+Utilizará a arquitetura própria do framework utilizado para web scraping [Scrapy](https://docs.scrapy.org/en/latest/index.html). Ele une a arquitetura de camadas ([Layered Arqchitecture](https://www.baeldung.com/cs/layered-architecture).
+O Scrapy é um framework de web scraping e crawling rápido e poderoso usado para extrair dados estruturados de sites. É um framework de código aberto e colaborativo que pode ser utilizado para uma ampla gama de finalidades, desde mineração de dados até monitoramento e testes automatizados. Foi projetada para ser **modular** e **extensível** contendo os seguintes componentes:
+
+- **Engine (Motor)**: O motor é responsável por controlar o fluxo de dados entre todos os componentes do sistema e acionar eventos quando ocorrem ações específicas.
+- **Scheduler (Agendador)**: O agendador recebe solicitações do motor e as enfileira para serem processadas posteriormente (também para o motor) quando o motor as solicitar.
+- **Downloader (Baixador)**: O baixador é responsável por buscar páginas da web e entregá-las ao motor, que por sua vez, as fornece para os spiders.
+- **Spiders (Spiders)**: Os spiders são classes personalizadas escritas pelos usuários do Scrapy para analisar respostas e extrair itens delas ou gerar solicitações adicionais a serem seguidas.
+- **Item Pipeline (Pipeline de Itens)**: A pipeline de itens é responsável por processar os itens depois que eles são extraídos (ou raspados) pelos spiders. Tarefas típicas incluem limpeza, validação e persistência (como armazenar o item em um banco de dados).
+
+<div style="text-align:center;">
+  <figure>
+    <img src="https://docs.scrapy.org/en/latest/_images/scrapy_architecture_02.png" width="600" alt="Arquitetura do Scrapy">
+  </figure>
+</div>
+
+
+
 
 ### ADRs
 
