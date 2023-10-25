@@ -23,6 +23,7 @@ A decisão tomada pela equipe de desenvolvimento é a utilização do framework 
 ## Consequências
 
 A decisão de utilizar o framework Scrapy para o serviço de crawler traz as seguintes consequências:
+
 **Positivas**
 - Garante a confiabilidade e robustez do serviço, tornando-o capaz de lidar com diferentes cenários e situações adversas.
 - Simplifica a manutenção e evolução do serviço, graças à arquitetura modular e à documentação abrangente do Scrapy.
@@ -31,8 +32,8 @@ A decisão de utilizar o framework Scrapy para o serviço de crawler traz as seg
 
 **Desafios potencias**
 
-1. **Configuração Inicial:** A configuração inicial do ambiente de desenvolvimento e do Scrapy pode ser desafiadora, especialmente para membros da equipe que não têm experiência anterior com a ferramenta.
+- Configuração Inicial: A configuração inicial do ambiente de desenvolvimento e do Scrapy pode ser desafiadora, especialmente para membros da equipe que não têm experiência anterior com a ferramenta.
 
-2. **Modelagem de Dados:** A extração e modelagem dos dados coletados dos sites de cifras exigem a modelagem correta para a extração dos mesmos.
+- Modelagem de Dados: A extração e modelagem dos dados coletados dos sites de cifras exigem a modelagem correta para a extração dos mesmos.
 
-3. **Taxa de Acesso ao Site:** É importante garantir que o crawler não sobrecarregue o site CifraClub com solicitações excessivas. Isso fará com que ele fique inacessível e não consiga exercer a função destinada a ele.
+- Taxa de Acesso ao Site: É importante garantir que o crawler não sobrecarregue o site CifraClub com solicitações excessivas. Isso fará com que ele fique inacessível e não consiga exercer a função destinada a ele.
