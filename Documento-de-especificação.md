@@ -222,3 +222,7 @@ O Kubernetes é um orquestrador automatizado de containers, nele é possível au
 ### Documentação
 - **Swagger**
 O Swagger é um conjunto de ferramentas amplamente utilizado no mercado para a documentação de APIs, ele oferece um conjunto de funcionalidades que permite que a documentação seja construida de maneira automática com base no código que foi desenvolvido. Isso possibilita que a documentação esteja sempre atualizada e disponível para consulta quando necessario. Essas caracteristicas fazem com o que o Swagger seja fundamental em sistemas com amplas arquiteturas ou com uma grande complexidade na comunicação, já que faz com que não seja necessário o acionamento do time responsável para a integração da API com outros sistemas.
+
+### Gerenciamento do projeto
+Para gerenciamento do projeto será utilizado a própria plataforma do GitHub no link
+https://github.com/users/Mateus-Gabardo/projects/2/views/1
