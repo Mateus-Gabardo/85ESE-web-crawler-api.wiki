@@ -55,6 +55,9 @@ O projeto tem como objetivo criar um sistema de microserviços para extrair info
 |--------|---------------|------------|----------|------------|
 | RNF01  | O sistema deve ser disponibilizado como uma API (Application Programming Interface) para permitir a interação e integração com outros sistemas e aplicativos de forma eficiente e padronizada. | V01 | 23-10-23 | Em desenvolvimento |
 
+## Diagrama de casos de uso
+<img src="https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/92892326/172b721d-7dd5-40cf-b143-f8c693993ab1" width="600">
+
 ## Arquitetura do software
 A arquitetura proposta para este projeto é baseada em microserviços interconectados, que desempenham funções específicas no contexto da extração, organização e armazenamento de informações de músicas do site cifraclub.com.br, bem como outros sites de música. Microserviços é uma abordagem arquitetônica para o desenvolvimento de software na qual uma aplicação é desmembrada em componentes independentes e altamente especializados, chamados de microserviços. Cada microserviço executa uma função específica e se comunica com os outros por meio de interfaces bem definidas, normalmente utilizando protocolos como HTTP/REST ou gRPC. Essa abordagem permite o desenvolvimento, implantação e escalabilidade independentes de cada microserviço, facilitando a manutenção e melhorando a flexibilidade do sistema como um todo. Neste caso, o sistema aqui apresentado é composto por três microserviços interconectados, implementando um crawler para extração de letras de músicas, um agendador para chamar o crawler em intervalos regulares e uma API backend para interagir com os dados coletados e coordenar a comunicação entre esses componentes.
 
