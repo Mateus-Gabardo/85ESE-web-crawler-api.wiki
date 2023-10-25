@@ -148,10 +148,15 @@ Cada um dos ambientes possui caracteristicas e usos distintos, mas somente se ut
 O Kubernetes é um orquestrador automatizado de containers, nele é possível automatizar a implantação, escalonamento e o gerenciamento dos aplicativos. O Docker e o Kubernetes funcionam de maneira extremamente eficiêntes quando utilizados em conjunto, ficando em responsabilidade do Docker a criação do container, e do Kubernetes o gerenciamento deles em cluster. Sendo assim, é possível controlar diversos aspectos, como o número máximo de réplicas, a quantidade de memória e processamento utilizado. O que trás diversos aspectos positivos, como a escalabidade, a auto recuperação, a reversão em caso de falha e a implementação contínua.
 
 ### Testes
+- **Unitário (JUnit)** O JUnit é a ferramenta mais popular para testes unitários em Java, ela permite que o código seja testado de maneira isolada.
+- **Integração (Postman)** O Postman é uma ferramenta amplamente utilizada para testes de API, com ela é possível definir solicitações e validar suas respostas.
+- **Cobertura** Para o presente trabalho foi definido uma cobertura mínima de 60%.
 
 ### Gerenciamento de artefatos
+- **SonarQube** O Sonar é uma ferramenta utilizada para a garantia de qualidade do código, com ela é possível gerar uma série de relatórios importantes como a medição da cobertura de código, detecção de vulnerabilidades, revisão de código e análise de código.
 
 ### Monitoramento
+- **Grafana** O Grafana é uma ferramenta para monitoramento e visualização de dados da aplicação, ela permite a visualização acessível e interativa de informações relevantes do sistema por meio de painéis.
 
 ### Documentação
 - **Swagger**
