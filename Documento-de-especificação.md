@@ -36,8 +36,6 @@ O projeto tem como objetivo criar um sistema de microserviços para extrair info
 2. O Crawler extrai informações de músicas do site cifrasclub.com e retorna as informações úteis já formatadas.
 3. A API Backend fornece uma interface para consultar e gerenciar os dados coletados, bem como chamar o crawler de música para realizar a extração dos dados. Será ele o responsável por salvar os dados.
 
-Claro, vou iniciar a lista de requisitos funcionais a partir do RF01:
-
 ## Requisitos funcionais
 
 | **Id** | **Descrição** | **Versão** | **Data**       | **Status** |
@@ -51,10 +49,23 @@ Claro, vou iniciar a lista de requisitos funcionais a partir do RF01:
 | RF07   | O sistema deve permitir aos usuários visualizar as letras de músicas de forma legível e amigável | V01 | 23-10-23 | Em desenvolvimento |
 | RF08   | O sistema deve ser capaz de atualizar periodicamente as letras de músicas para refletir as alterações no site cifraclub.com.br | V01 | 23-10-23 | Em desenvolvimento |
 
-Claro, aqui está o requisito não funcional no padrão especificado:
-
 ## Requisitos não funcionais
 
 | **Id** | **Descrição** | **Versão** | **Data** | **Status** |
 |--------|---------------|------------|----------|------------|
 | RNF01  | O sistema deve ser disponibilizado como uma API (Application Programming Interface) para permitir a interação e integração com outros sistemas e aplicativos de forma eficiente e padronizada. | V01 | 23-10-23 | Em desenvolvimento |
+
+## Arquitetura do software
+
+### Estilo arquitetural
+* Crawler de música
+* API de gerenciamento.
+
+### ADRs
+
+## Padrões de projeto
+
+## Pipeline
+### Versionamento
+### Servidor CI/CD
+### Implementação de build
