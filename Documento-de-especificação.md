@@ -129,3 +129,14 @@ Ferramenta de automação de código aberto que permite criar pipelines de entre
 - **Maven e Docker**
 O Maven é uma ferramenta de automação de compilação amplamente utilizada na construção de projetos Java. Ele simplifica o processo de compilação, teste e empacotamento de aplicativos Java, garantindo que as dependências sejam gerenciadas de forma eficaz.
 Já o Docker é uma plataforma de contêiner que permite empacotar aplicativos e suas dependências em contêineres isolados. Ele simplifica o processo de implantação, garantindo que os aplicativos sejam executados consistentemente em diferentes ambientes, desde o desenvolvimento até a produção.
+
+### Ambientes
+Foram definidos três ambientes conforme o padrão atual do mercado de desenvolvimento de software, são eles:
+
+* **Local** - O ambiente de desenvolvimento local é amplamente utilizado no processo de desenvolvimento de software. Este ambiente é configurado na própria máquina do desenvolvedor, com o objetivo de permitir a execução e teste prático do software de maneira controlada e isolada dos demais ambientes. Garantindo assim que as modificações realizadas durante o desenvolvimento funcionem de maneira esperada, servindo como uma revisão antes que o software seja liberado para o ambiente de homologação.
+
+* **Homologação** - O ambiente de homologação é extremamente importante para a garantia de qualidade do software, apôs o desenvolvimento e teste inicial do sistema, o software é testado de maneira rigorosa para garantir que atenda aos requisitos de negócio, qualidade e segurança. Com a aprovação nesses testes, o software é homologado e está pronto para seguir para produção.
+
+* **Produção** - O ambiente de produção é o ponto mais crítico e a etapa final no ciclo do processo de desenvolvimento, este ambiente disponibiliza efetivamente o sistema ao uso final do cliente. O ambiente de produção deve garantir que o sistema possua disponbilidade, desempenho, confiabilidade e segurança.
+
+Cada um dos ambientes possui caracteristicas e usos distintos, mas somente se utilizados de maneira conjunta e em sequência poderam garantir que o software seja desenvolvido de maneira profissional, e o processo de desenvolvimento cause o mínimo impacto possível aos usuários do sistema.
