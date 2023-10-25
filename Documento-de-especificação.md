@@ -66,7 +66,7 @@ A comunicação entre esses microserviços é realizada seguindo o padrão REST 
 O REST é baseado em princípios simples, incluindo a utilização de URIs (Uniform Resource Identifiers) para identificar recursos, o uso de métodos HTTP para definir ações a serem executadas nos recursos (por exemplo, GET para recuperar, POST para criar), e a transferência de representações de recursos (normalmente em formato JSON ou XML) entre o cliente e o servidor. Isso torna a comunicação eficiente e altamente flexível.
 
 ### Estilo arquitetural
-#### **Web-crawler-cifras**
+#### **Web-crawler-api**
 Utilizará a arquitetura própria do framework Spring que une o padrão de arquitetura em camadas (também conhecido como arquitetura de camadas) e o princípio de Inversão de Controle (IoC);
 Dentre as camadas comum estão:
 
