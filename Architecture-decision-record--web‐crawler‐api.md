@@ -1,6 +1,4 @@
-# Registro de Decisão de Arquitetura (ADR)
-
-## Utilização do Framework Scrapy para o Serviço de [85ESE-web-crawler-cifras](https://github.com/Mateus-Gabardo/85ESE-web-crawler-cifras)
+# Utilização do Framework Scrapy para o Serviço de [85ESE-web-crawler-cifras](https://github.com/Mateus-Gabardo/85ESE-web-crawler-cifras)
 
 ## Status: Aceito
 
