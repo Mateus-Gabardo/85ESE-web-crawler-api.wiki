@@ -113,6 +113,7 @@ A arquitetura em camadas tem algumas relações com os princípios do SOLID, que
 ### ADRs
 * [ADR web‐crawler‐cifras](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-records-for-web%E2%80%90crawler%E2%80%90cifras)
 * [ADR web‐crawler-api](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-record--web%E2%80%90crawler%E2%80%90api)
+* [ADR web‐crawler-scheduler](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-records-for-web%E2%80%90crawler%E2%80%90scheduler)
 
 ## Padrões de projeto
 
