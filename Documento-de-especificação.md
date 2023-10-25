@@ -62,6 +62,58 @@ relevantes e armazená-las em um banco de dados PostgreSQL. O sistema será comp
 ## Diagrama de casos de uso
 <img src="https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/92892326/172b721d-7dd5-40cf-b143-f8c693993ab1" width="600">
 
+## Detalhamento dos casos de uso
+
+### UC01 - Extrair Letras de Músicas
+| Nome | UC01 - Extrair Letras de Músicas |
+|------|----------------------------------|
+| Escopo | Extrair letras de músicas do site de cifras (RF01) |
+| Descrição do Propósito | Permitir que o sistema extraia letras de músicas do site de cifras |
+| Interessados e Interesses | Sistema, administradores do sistema |
+| Pré-condições | N/A |
+| Pós-Condições | Letras de músicas extraídas e armazenadas no banco de dados (RF02, RF03) |
+| Fluxo de Eventos Normal | 1. O sistema inicia a extração das letras de músicas. 2. O sistema organiza as informações extraídas (RF02). 3. O sistema armazena as informações no banco de dados PostgreSQL (RF03). |
+| Fluxo de Eventos de Exceção | 1. O sistema não consegue extrair uma letra de música específica.|
+
+**P01**
+
+Payload
+```json
+{
+"url" : "Url do site de cifras"
+}
+```
+Response
+```json
+{
+"title" = "Titulo da musica"
+"lyric" = "Letra"
+"author" = "Nome do autor"
+"cifra" = "XML da cifra"
+"link_ref" = "endereço da url"
+}
+```
+### UC02 - Agendar Extração de Letras de Músicas
+| Nome | UC02 - Agendar Extração de Letras de Músicas |
+|------|-----------------------------------------------|
+| Escopo | Agendar a extração de letras de músicas em intervalos regulares (RF05) |
+| Descrição do Propósito | Permitir que o sistema agende a extração de letras de músicas em momentos específicos. |
+| Interessados e Interesses | Sistema, administradores do sistema |
+| Pré-condições | N/A |
+| Pós-Condições | Agendamento realizado com sucesso (RF05) |
+| Fluxo de Eventos Normal | 1. O sistema agenda a extração de letras de músicas em intervalos regulares. |
+
+### UC03 - Manter letras de música
+| Nome | UC03 - Manter letras de música |
+|------|-----------------------------------------------|
+| Escopo | Fornecer uma API backend para interagir com os dados coletados e permitir a comunicação entre os componentes (RF06) |
+| Descrição do Propósito | Permitir que os usuários e outros sistemas interajam com os dados coletados. |
+| Interessados e Interesses | Usuários, sistemas externos |
+| Pré-condições | N/A |
+| Pós-Condições | Interações com os dados coletados realizadas com sucesso (RF06) |
+| Fluxo de Eventos Normal | 1. Os usuários ou sistemas externos fazem solicitações para interagir com os dados. 2. O sistema responde às solicitações e permite a interação com os dados (RF06). |
+| Fluxo de Eventos de Exceção | 1. O sistema não consegue atender a uma solicitação específica. |
+
 ## Arquitetura do software
 A arquitetura proposta para este projeto é baseada em microserviços interconectados, que desempenham funções específicas no contexto da extração, organização e armazenamento de informações de músicas do site cifraclub.com.br, bem como outros sites de música. Microserviços é uma abordagem arquitetônica para o desenvolvimento de software na qual uma aplicação é desmembrada em componentes independentes e altamente especializados, chamados de microserviços. Cada microserviço executa uma função específica e se comunica com os outros por meio de interfaces bem definidas, normalmente utilizando protocolos como HTTP/REST ou gRPC. Essa abordagem permite o desenvolvimento, implantação e escalabilidade independentes de cada microserviço, facilitando a manutenção e melhorando a flexibilidade do sistema como um todo. Neste caso, o sistema aqui apresentado é composto por três microserviços interconectados, implementando um crawler para extração de letras de músicas, um agendador para chamar o crawler em intervalos regulares e uma API backend para interagir com os dados coletados e coordenar a comunicação entre esses componentes.
 
