@@ -1,7 +1,6 @@
 # Documento de especificações do projeto de Microserviços para Extração de Letras de Músicas
 
-![](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/46227839/be958134-8f81-4c53-bb71-54a8c5851b7d)
-
+![](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/assets/46227839/cc49404b-84c3-4210-986e-1e3261e1ccb1)
 
 ## Visão Geral
 O projeto tem como objetivo criar um sistema de microserviços para extrair informações de músicas do site cifraclub.com.br, organizar as informações 
@@ -203,7 +202,7 @@ Foram definidos três ambientes conforme o padrão atual do mercado de desenvolv
 Cada um dos ambientes possui caracteristicas e usos distintos, mas somente se utilizados de maneira conjunta e em sequência poderam garantir que o software seja desenvolvido de maneira profissional, e o processo de desenvolvimento cause o mínimo impacto possível aos usuários do sistema.
 
 ### Deploy
-* **Github Actions, Jenkins e Kubernetes** O Github Actions é uma ferramenta integrada ao Github que permite a execução de fluxos de trabalho de maneira automatizada por meio da utilização de gatilhos de eventos, como ao realizar o push em uma branch específica o processo de deploy ser executado automaticamente.
+* **Github Actions, Jenkins e Nexus** O Github Actions é uma ferramenta integrada ao Github que permite a execução de fluxos de trabalho de maneira automatizada por meio da utilização de gatilhos de eventos, como ao realizar o push em uma branch específica o processo de deploy ser executado automaticamente.
 
 ### Execução
 - **Docker e Kubernetes**
