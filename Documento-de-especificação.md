@@ -116,6 +116,11 @@ A arquitetura em camadas tem algumas relações com os princípios do SOLID, que
 * [ADR web‐crawler-scheduler](https://github.com/Mateus-Gabardo/85ESE-web-crawler-api/wiki/Architecture-decision-records-for-web%E2%80%90crawler%E2%80%90scheduler)
 
 ## Padrões de projeto
+A o uso de padrões de projeto é fundamental na engenharia de software e no desenvolvimento de sistemas complexos. Esses padrões são soluções comprovadas para problemas recorrentes de design e arquitetura de software. Eles oferecem uma base sólida para a criação de sistemas que atendam às necessidades dos usuários, sejam facilmente mantidos e evoluam conforme as mudanças ocorrem.
+
+
+
+
 
 ## Pipeline
 ### Versionamento
