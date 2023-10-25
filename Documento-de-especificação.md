@@ -64,6 +64,23 @@ O REST é baseado em princípios simples, incluindo a utilização de URIs (Unif
 
 ### Estilo arquitetural
 #### **Web-crawler-cifras**
+Utilizará a arquitetura própria do framework Spring que une o padrão de arquitetura em camadas (também conhecido como arquitetura de camadas) e o princípio de Inversão de Controle (IoC);
+Dentre as camadas comum estão:
+
+   - **Camada de Modelo (Model):** Nesta camada, você define as classes que representam seus objetos de negócios, também conhecidos como modelos. Essas classes geralmente mapeiam diretamente para tabelas de banco de dados em aplicativos de persistência de dados.
+
+   - **Camada de Repositório (Repository):** A camada de repositório é responsável pelo acesso a dados. Aqui, você define interfaces de repositório ou classes que interagem com o banco de dados para realizar operações de CRUD (Create, Read, Update, Delete) em objetos de modelo.
+
+   - **Camada de Serviço (Service):** A camada de serviço contém a lógica de negócios do aplicativo. Os serviços coordenam as operações entre os repositórios e modelam as classes para executar a lógica de negócios.
+
+   - **Camada de Controle (Controller):** A camada de controle cuida das solicitações e respostas HTTP. Controladores recebem solicitações do cliente, interagem com os serviços e retornam respostas apropriadas.
+
+   - **Camada de Apresentação (View):** Em muitos casos, especialmente em aplicativos da web, há uma camada de apresentação que lida com a renderização de páginas e a apresentação de dados para o usuário.
+
+2. **Inversão de Controle (IoC):**
+   O Spring faz uso extensivo do princípio de Inversão de Controle (IoC) por meio de seu contêiner IoC. Isso significa que o controle da criação e gerenciamento de objetos é transferido do código de aplicativo para o contêiner Spring. Isso promove a desvinculação e facilita a manutenção e teste de componentes individuais.
+
+#### **Web-crawler-cifras**
 Utilizará a arquitetura própria do framework utilizado para web scraping [Scrapy](https://docs.scrapy.org/en/latest/index.html). Ele une a arquitetura de camadas ([Layered Arqchitecture](https://www.baeldung.com/cs/layered-architecture).
 O Scrapy é um framework de web scraping e crawling rápido e poderoso usado para extrair dados estruturados de sites. É um framework de código aberto e colaborativo que pode ser utilizado para uma ampla gama de finalidades, desde mineração de dados até monitoramento e testes automatizados. Foi projetada para ser **modular** e **extensível** contendo os seguintes componentes:
 
@@ -79,8 +96,16 @@ O Scrapy é um framework de web scraping e crawling rápido e poderoso usado par
   </figure>
 </div>
 
+###### Relação com o SOLID
+A arquitetura em camadas tem algumas relações com os princípios do SOLID, que são diretrizes de design de código orientado a objetos. Dentre os princípios do SOLID, podemos destacar os seguintes e relacioná-los à arquitetura em camadas:
 
+1. **Princípio da Responsabilidade Única (SRP - Single Responsibility Principle):** O SRP prega que uma classe deve ter apenas um motivo para mudar. Na arquitetura em camadas, cada camada tem uma responsabilidade claramente definida.
 
+2. **Princípio do Aberto/Fechado (OCP - Open/Closed Principle):** O OCP incentiva que o software seja aberto para extensão, mas fechado para modificação. Na arquitetura em camadas, as camadas são projetadas de forma a permitir a extensão por meio da adição de novas camadas ou componentes, sem a necessidade de modificar as camadas existentes. Isso promove a extensibilidade da arquitetura.
+
+3. **Princípio da Inversão de Dependência (DIP - Dependency Inversion Principle):** O DIP incentiva a dependência em abstrações, não em implementações concretas. Na arquitetura em camadas, as camadas superiores dependem das camadas inferiores por meio de interfaces bem definidas, o que promove a inversão de dependência. Isso permite que diferentes implementações possam ser usadas em cada camada, desde que cumpram as interfaces especificadas.
+
+4. **Princípio da Substituição de Liskov (LSP - Liskov Substitution Principle):** Embora o LSP seja mais aplicável a relacionamentos de herança, ele enfatiza que os objetos derivados devem ser substituíveis por objetos de suas classes base. Na arquitetura em camadas, a consistência nas interfaces entre camadas garante que diferentes implementações possam ser usadas de maneira intercambiável nas camadas, desde que cumpram as interfaces definidas.
 
 ### ADRs
 
@@ -88,5 +113,14 @@ O Scrapy é um framework de web scraping e crawling rápido e poderoso usado par
 
 ## Pipeline
 ### Versionamento
+- **GitHub**
+Plataforma de hospedagem de código-fonte que oferece controle de versão e colaboração para desenvolvedores. Ele é amplamente utilizado para armazenar e gerenciar o código-fonte de projetos de software.
+
 ### Servidor CI/CD
+- **Jenkins**
+Ferramenta de automação de código aberto que permite criar pipelines de entrega contínua e integração contínua. Ele é altamente configurável e suporta uma ampla variedade de plugins que facilitam a automação de tarefas, como compilação, teste e implantação.
+
 ### Implementação de build
+- **Maven e Docker**
+O Maven é uma ferramenta de automação de compilação amplamente utilizada na construção de projetos Java. Ele simplifica o processo de compilação, teste e empacotamento de aplicativos Java, garantindo que as dependências sejam gerenciadas de forma eficaz.
+Já o Docker é uma plataforma de contêiner que permite empacotar aplicativos e suas dependências em contêineres isolados. Ele simplifica o processo de implantação, garantindo que os aplicativos sejam executados consistentemente em diferentes ambientes, desde o desenvolvimento até a produção.
