@@ -204,7 +204,7 @@ Foram definidos três ambientes conforme o padrão atual do mercado de desenvolv
 Cada um dos ambientes possui caracteristicas e usos distintos, mas somente se utilizados de maneira conjunta e em sequência poderam garantir que o software seja desenvolvido de maneira profissional, e o processo de desenvolvimento cause o mínimo impacto possível aos usuários do sistema.
 
 ### Deploy
-* **Github Actions, Jenkins e Nexus** O Github Actions é uma ferramenta integrada ao Github que permite a execução de fluxos de trabalho de maneira automatizada por meio da utilização de gatilhos de eventos, como ao realizar o push em uma branch específica o processo de deploy ser executado automaticamente.
+* **Github Actions** O Github Actions é uma ferramenta integrada ao Github que permite a execução de fluxos de trabalho de maneira automatizada por meio da utilização de gatilhos de eventos, como ao realizar o push em uma branch específica o processo de deploy ser executado automaticamente.
 
 ### Execução
 - **Docker e Kubernetes**
